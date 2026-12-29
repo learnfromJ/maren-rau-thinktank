@@ -25,6 +25,7 @@ This repository serves as a structured digital garden where I document organizat
 * A curated archive of **20 in-depth, one-on-one and multi-stakeholder interviews** with senior executives, founders, and operational leaders across diverse industries—examining real-world decision-making, organizational growth bottlenecks, and governance challenges. *(Fully anonymized)*
 * **Featured Dialogues:**
   * [Dialogue #01: When Founders, Investors, and Scientists Converge on One Pain Point](./04-executive-interviews/dialogue-01-venture-building-and-commercialization.md)
+  * [Dialogue #02: From Lab to Clinic — Breaking Concept Bubbles in Healthcare Innovation](./04-executive-interviews/dialogue-02-clinical-needs-to-innovation.md)
 
 ---
 
