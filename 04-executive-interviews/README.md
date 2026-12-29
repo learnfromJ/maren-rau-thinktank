@@ -14,7 +14,9 @@ This archive contains **20 in-depth, one-on-one and multi-stakeholder executive 
 | # | Dialogue Title | Guest Profiles (Anonymized) | Key Research Themes |
 | :--- | :--- | :--- | :--- |
 | **01** | **[When Founders, Investors, and Scientists Converge on One Pain Point](./dialogue-01-venture-building-and-commercialization.md)** | • Early-Stage VC Partner<br>• Industrial Sustainability CEO<br>• Global Biopharma Strategy Executive | `#OpportunityRecognition`<br>`#TechnologyCommercialization`<br>`#CrossBorderStrategy`<br>`#TeamDynamics` |
-| **02** | *Upcoming Dialogue #02* | *To be archived* | — |
+
+| **02** | **[From Lab to Clinic: Breaking Concept Bubbles in Healthcare Innovation](./dialogue-02-clinical-needs-to-innovation.md)** | • Attending Surgeon & Clinical PI (Grade-A Tertiary Hospital) | `#HealthcareInnovation`<br>`#LabToClinic`<br>`#AIGovernance`<br>`#ScientificRigor` |
+
 | **03** | *Upcoming Dialogue #03* | *To be archived* | — |
 
 ---
