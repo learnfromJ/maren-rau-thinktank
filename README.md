@@ -2,8 +2,6 @@
 
 Welcome to my personal knowledge base and advisory playbook.
 
-With **7+ years of hands-on experience** designing workflows, coordinating multi-stakeholder programs, and running complex operations (averaging 200+ concurrent projects per year), I am transitioning toward **Corporate Management research (M.Sc. & Ph.D. in Germany)** and **external management advisory**.
-
 This repository serves as a structured digital garden where I document organizational management research notes, practical operational playbooks, advisory frameworks, and firsthand executive interviews.
 
 ---
