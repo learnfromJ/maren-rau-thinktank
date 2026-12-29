@@ -22,7 +22,9 @@ This repository serves as a structured digital garden where I document organizat
 * Abstracted models, checklists, and communication protocols for keeping complex projects predictable and audit-ready.
 
 ### 4. [Executive Interviews & Leadership Insights](./04-executive-interviews/) *(Primary Empirical Archive)*
-* A curated archive of **20 in-depth, one-on-one interviews** with senior executives, founders, and operational leaders across diverse industries—examining real-world decision-making, organizational growth bottlenecks, and governance challenges. *(Fully anonymized)*
+* A curated archive of **20 in-depth, one-on-one and multi-stakeholder interviews** with senior executives, founders, and operational leaders across diverse industries—examining real-world decision-making, organizational growth bottlenecks, and governance challenges. *(Fully anonymized)*
+* **Featured Dialogues:**
+  * [Dialogue #01: When Founders, Investors, and Scientists Converge on One Pain Point](./04-executive-interviews/dialogue-01-venture-building-and-commercialization.md)
 
 ---
 
