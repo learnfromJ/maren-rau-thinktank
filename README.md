@@ -2,6 +2,8 @@
 
 Welcome to my personal knowledge base and advisory playbook.
 
+With **7+ years of hands-on experience** designing workflows, coordinating multi-stakeholder programs, and running complex operations (averaging 200+ concurrent projects per year), I am transitioning toward **Corporate Management research (M.Sc. & Ph.D. in Germany)** and **external management advisory**.
+
 This repository serves as a structured digital garden where I document organizational management research notes, practical operational playbooks, advisory frameworks, and firsthand executive interviews.
 
 ---
@@ -14,8 +16,7 @@ This repository serves as a structured digital garden where I document organizat
 ### 2. [Digital Operations & System Workflows](./02-digital-operations/)
 * Practical playbooks on bridging rigid enterprise SaaS tools with messy, real-world local execution.
 * **Featured Field Notes:**
-  * [Practical Notes on Running Large-Scale Evaluation Workflows (English)](./02-digital-operations/evaluation-workflow-en.md)
-  * [大规模评审与复杂运营工作流实战笔记 (中文)](./02-digital-operations/evaluation-workflow-zh.md)
+  * [Practical Notes on Running Large-Scale Evaluation Workflows](./02-digital-operations/evaluation-workflow-en.md)
 
 ### 3. [Advisory Frameworks & Mental Models](./03-advisory-frameworks/)
 * Abstracted models, checklists, and communication protocols for keeping complex projects predictable and audit-ready.
