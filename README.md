@@ -1,37 +1,38 @@
-# maren-rau-thinktank
-Personal Knowledge Base &amp; Advisory Playbook on Corporate Management &amp; Digital Operations | By Maren Rau
-Maren Rau | Management & Governance Think Tank
+# Maren Rau | Management & Governance Think Tank
 
 Welcome to my personal knowledge base and advisory playbook.
 
+With **7+ years of hands-on experience** designing workflows, coordinating multi-stakeholder programs, and running complex operations (averaging 200+ concurrent projects per year), I am transitioning toward **Corporate Management research (M.Sc. & Ph.D. in Germany)** and **external management advisory**.
+
 This repository serves as a structured digital garden where I document organizational management research notes, practical operational playbooks, advisory frameworks, and firsthand executive interviews.
 
-🗺️ Knowledge Base Structure
+---
 
+## 🗺️ Knowledge Base Structure
 
-1. Corporate Management & Organization Theory (Core Academic Focus)
+### 1. [Corporate Management & Organization Theory](./01-corporate-management/) *(Core Academic Focus)*
+* Academic notes, literature syntheses, and research frameworks on corporate governance, organizational design, and cross-border management. *(Continuously updated)*
 
-• Academic notes, literature syntheses, and research frameworks on corporate governance, organizational design, and cross-border management. (Continuously updated)
+### 2. [Digital Operations & System Workflows](./02-digital-operations/)
+* Practical playbooks on bridging rigid enterprise SaaS tools with messy, real-world local execution.
+* **Featured Field Notes:**
+  * [Practical Notes on Running Large-Scale Evaluation Workflows (English)](./02-digital-operations/evaluation-workflow-en.md)
+  * [大规模评审与复杂运营工作流实战笔记 (中文)](./02-digital-operations/evaluation-workflow-zh.md)
 
-2. Digital Operations & System Workflows
+### 3. [Advisory Frameworks & Mental Models](./03-advisory-frameworks/)
+* Abstracted models, checklists, and communication protocols for keeping complex projects predictable and audit-ready.
 
-• Practical playbooks on bridging rigid enterprise SaaS tools with messy, real-world local execution.
-• Featured Field Notes:
-	• Practical Notes on Running Large-Scale Evaluation Workflows (English)
-	• 大规模评审与复杂运营工作流实战笔记 (中文)
+### 4. [Executive Interviews & Leadership Insights](./04-executive-interviews/) *(Primary Empirical Archive)*
+* A curated archive of **20 in-depth, one-on-one interviews** with senior executives, founders, and operational leaders across diverse industries—examining real-world decision-making, organizational growth bottlenecks, and governance challenges. *(Fully anonymized)*
 
-3. Advisory Frameworks & Mental Models
+---
 
-• Abstracted models, checklists, and communication protocols for keeping complex projects predictable and audit-ready.
+## 📌 Featured Framework: The 4D-Flow Deterministic Delivery Model
 
-4. Executive Interviews & Leadership Insights (Primary Empirical Archive)
+* 📄 **[Click here to view the full-resolution 4D-Flow Architecture One-Pager (PDF)](./4d-flow-architecture-ver-20261229.pdf)**
 
-• A curated archive of 20 in-depth, one-on-one interviews with senior executives, founders, and operational leaders across diverse industries—examining real-world decision-making, organizational growth bottlenecks, and governance challenges. (Fully anonymized)
+---
 
-📌 Featured Framework: The 4D-Flow Deterministic Delivery Model
-
-
-📫 Connect & Disclaimer
-
-• Author: Maren Rau
-• Disclaimer: All operational case studies, field observations, and executive interviews in this repository are fully anonymized and abstracted for educational, academic, and management advisory discussion purposes.
+## 📫 Connect & Disclaimer
+* **Author:** Maren Rau
+* **Disclaimer:** All operational case studies, field observations, and executive interviews in this repository are fully anonymized and abstracted for educational, academic, and management advisory discussion purposes.
